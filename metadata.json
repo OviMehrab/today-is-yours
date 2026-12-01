@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday, Pookie!",
+  "description": "An interactive birthday celebration keepsake for Pookie — December 3, 2026.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
