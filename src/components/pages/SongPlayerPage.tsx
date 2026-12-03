@@ -258,7 +258,7 @@ export function SongPlayerPage() {
                   <Play className="h-5 w-5 fill-current ml-0.5" />
                 </div>
                 <div>
-                  <p className="text-sm font-bold">Play our song</p>
+                  <p className="text-sm font-bold">Play birthday song</p>
                   <p className="text-xs text-rose-200/80">
                     Tap here or click the vinyl disc
                   </p>

@@ -83,17 +83,27 @@ export function LetterPage() {
               </p>
 
               {/* Featured Keepsake Birthday Card Photo */}
-              <div className="overflow-hidden rounded-2xl border border-rose-100 bg-rose-50/50 p-2 shadow-sm">
+              <div className="mx-auto max-w-[340px] overflow-hidden rounded-2xl border border-rose-100 bg-white p-1.5 shadow-sm">
                 <div className="relative overflow-hidden rounded-xl">
-                  <PhotoSlot
-                    photo={BIRTHDAY_CONFIG.letter.cardPhoto}
-                    aspectClass="aspect-[4/3]"
-                  />
-                  <div className="pointer-events-none absolute inset-x-0 top-3 text-center">
-                    <span className="rounded-full bg-white/85 px-3 py-1 font-serif text-xs tracking-[0.2em] text-[#6d3d4e] uppercase">
-                      December 3 · Pookie
-                    </span>
-                  </div>
+                  {BIRTHDAY_CONFIG.letter.cardPhoto.imageSrc ? (
+                    <img
+                      src={BIRTHDAY_CONFIG.letter.cardPhoto.imageSrc}
+                      alt={BIRTHDAY_CONFIG.letter.cardPhoto.label}
+                      className="block h-auto w-full rounded-xl object-contain"
+                    />
+                  ) : (
+                    <>
+                      <PhotoSlot
+                        photo={BIRTHDAY_CONFIG.letter.cardPhoto}
+                        aspectClass="aspect-[4/3]"
+                      />
+                      <div className="pointer-events-none absolute inset-x-0 top-3 text-center">
+                        <span className="rounded-full bg-white/85 px-3 py-1 font-serif text-xs tracking-[0.2em] text-[#6d3d4e] uppercase">
+                          December 3 · Pookie
+                        </span>
+                      </div>
+                    </>
+                  )}
                 </div>
               </div>
 
